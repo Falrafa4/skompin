@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --primary: #800000;
+    --secondary: #fafafa;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none !important;
+}
+
+li {
+    list-style: none;
+}
+
+body {
+    font-family: 'Nunito Sans', Arial, sans-serif !important;
+}
+
+h1, h2, h3 {
+    font-family: 'Raleway', serif;
+}
